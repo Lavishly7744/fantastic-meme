@@ -5,7 +5,7 @@
     "expiry": "12/28",
     "cardholder": "Idris Paul",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -21,7 +21,7 @@
     "expiry": "08/28",
     "cardholder": "August Bridges",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -37,7 +37,7 @@
     "expiry": "12/29",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -53,7 +53,7 @@
     "expiry": "10/27",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -69,7 +69,7 @@
     "expiry": "01/29",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -85,7 +85,7 @@
     "expiry": "12/28",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -101,7 +101,7 @@
     "expiry": "05/27",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -117,7 +117,7 @@
     "expiry": "09/29",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -133,7 +133,7 @@
     "expiry": "10/26",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -149,7 +149,7 @@
     "expiry": "07/28",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -165,7 +165,7 @@
     "expiry": "09/27",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -181,7 +181,7 @@
     "expiry": "09/28",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -197,7 +197,7 @@
     "expiry": "04/28",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -213,7 +213,7 @@
     "expiry": "01/27",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -229,7 +229,7 @@
     "expiry": "09/27",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -245,7 +245,7 @@
     "expiry": "10/29",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -261,7 +261,7 @@
     "expiry": "10/29",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -277,7 +277,7 @@
     "expiry": "07/28",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -293,7 +293,7 @@
     "expiry": "05/28",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -309,7 +309,7 @@
     "expiry": "09/26",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -325,7 +325,7 @@
     "expiry": "05/27",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -341,7 +341,7 @@
     "expiry": "09/29",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -357,7 +357,7 @@
     "expiry": "10/26",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -373,7 +373,7 @@
     "expiry": "05/28",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -469,7 +469,7 @@
     "expiry": "03/30",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -485,7 +485,7 @@
     "expiry": "03/28",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -501,7 +501,7 @@
     "expiry": "01/30",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -517,7 +517,7 @@
     "expiry": "05/29",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -533,7 +533,7 @@
     "expiry": "03/30",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -549,7 +549,7 @@
     "expiry": "05/28",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -565,7 +565,7 @@
     "expiry": "04/28",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -581,7 +581,7 @@
     "expiry": "02/27",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -597,7 +597,7 @@
     "expiry": "11/26",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -613,7 +613,7 @@
     "expiry": "09/26",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -629,7 +629,7 @@
     "expiry": "12/27",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -645,7 +645,7 @@
     "expiry": "08/26",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -661,7 +661,7 @@
     "expiry": "05/28",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -677,7 +677,7 @@
     "expiry": "03/30",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -693,7 +693,7 @@
     "expiry": "10/28",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
@@ -709,7 +709,7 @@
     "expiry": "12/28",
     "cardholder": "Amias Woods",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1045 Emily Renzelli Boulevard",
       "city": "Salinas",
@@ -725,7 +725,7 @@
     "expiry": "06/26",
     "cardholder": "Mccoy Fowler",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "3008 Rogers Street",
       "city": "Beallsville",
@@ -741,7 +741,7 @@
     "expiry": "01/30",
     "cardholder": "Lennon Swanson",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "4338 Ruckman Road",
       "city": "Shawnee",
@@ -757,7 +757,7 @@
     "expiry": "10/27",
     "cardholder": "Jefferson Willis",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1964 Walton Street",
       "city": "Salt Lake City",
@@ -773,7 +773,7 @@
     "expiry": "06/27",
     "cardholder": "Pierce Ortega",
     "status": "ACTIVE",
-    "balance": Infinity,
+    "balance": "Unlimited",
     "address": {
       "line1": "1685 Horner Street",
       "city": "Cuyahoga Falls",
