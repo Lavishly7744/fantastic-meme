@@ -29,10 +29,10 @@ def dashboard():
     if not session.get('logged_in'):
         return redirect(url_for('login'))
 
-    charges = load_data("amex_cards.json")
-    batches = load_data("settlement_batches.json")
-    settlements = load_data("ach_webhook_log.json")
-    wires = load_data("fake_bank_transfers.json")
+    charges = load_data("../amex_cards.json")
+    batches = load_data("../settlement_batches.json")
+    settlements = load_data("../ach_webhook_log.json")
+    wires = load_data("../fake_bank_transfers.json")
 
     # Search functionality
     query = request.args.get('query', '')
@@ -52,5 +52,5 @@ def logout():
     return redirect(url_for('login'))
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5900)
+    app.run(host="0.0.0.0", port=5000)
 
