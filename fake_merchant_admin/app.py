@@ -5,6 +5,18 @@ import os
 app = Flask(__name__)
 app.secret_key = os.environ.get('SECRET_KEY', os.urandom(24).hex())
 
+# Configure for Replit proxy environment
+app.config['SERVER_NAME'] = None  # Allow any host
+app.config['APPLICATION_ROOT'] = '/'
+
+# Add cache control for Replit environment
+@app.after_request
+def after_request(response):
+    response.headers['Cache-Control'] = 'no-cache, no-store, must-revalidate'
+    response.headers['Pragma'] = 'no-cache'
+    response.headers['Expires'] = '0'
+    return response
+
 # Load data from JSON files
 def load_data(filename):
     if os.path.exists(filename):
