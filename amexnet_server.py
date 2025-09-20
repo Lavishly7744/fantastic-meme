@@ -3,11 +3,14 @@ from flask import Flask, request, jsonify
 import random
 import datetime
 
-# ✅ Define SOCKS5 proxy settings for Tor
+# ✅ Define SOCKS5 proxy settings for Tor (optional)
+import os
+USE_TOR = os.getenv('USE_TOR', 'false').lower() == 'true'
+
 proxies = {
     'http': 'socks5h://127.0.0.1:9050',
     'https': 'socks5h://127.0.0.1:9050'
-}
+} if USE_TOR else None
 
 app = Flask(__name__)
 
@@ -49,11 +52,11 @@ def settlement():
         return jsonify({"status": "error", "reason": "missing_fields"}), 400
 
     try:
-        # Route through Tor proxy
+        # Route through Tor proxy if enabled, otherwise direct
         response = requests.post(
             merchant_endpoint,
             json=batch_data,
-            proxies=proxies,   # ✅ Forced Tor routing
+            proxies=proxies if USE_TOR else None,
             timeout=15
         )
         merchant_result = response.json()
@@ -71,4 +74,4 @@ def index():
     return jsonify({"message": "AmexNet Processor Active"}), 200
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+    app.run(host="0.0.0.0", port=6000)

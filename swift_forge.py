@@ -1,3 +1,5 @@
+import datetime
+
 def generate_full_swift_message(transaction_id, sender_bic="FAKEUS33", receiver_bic="REALUS00"):
     today = datetime.datetime.now()
 
