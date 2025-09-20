@@ -63,3 +63,4 @@ selenium
 SQLAlchemy
 urllib3
 Werkzeug
+flask-cors

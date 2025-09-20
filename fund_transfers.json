@@ -1,0 +1,19 @@
+[
+  {
+    "transfer_id": "5c81d164-60ff-4bf1-8995-2b1ab380288e",
+    "from_pan": "SYSTEM",
+    "to_pan": "***********4915",
+    "from_cardholder": "System",
+    "to_cardholder": "Idris Paul",
+    "amount": 1000.0,
+    "description": "Initial funds for testing",
+    "timestamp": "2025-09-20T19:28:01.407387",
+    "status": "COMPLETED"
+  },
+  {
+    "transfer_id": "a6f56fb5-b7d5-40fd-9cfe-378bf65a86a8",
+    "from_pan": "SYSTEM",
+    "to_pan": "***********0658",
+    "from_cardholder": "System",
+    "to_cardholder": "August Bridges",
+    "amount": 

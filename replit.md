@@ -18,6 +18,7 @@ This project simulates a complete fake financial clearing network including card
 - **bin_responder.py** (Port 5400) - BIN metadata lookup service
 - **merchant_reporting_api.py** (Port 5500) - Daily merchant reporting
 - **stripenet_server.py** (Port 5001) - Alternative payment processing
+- **funds_movement_api.py** (Port 8000) - **NEW**: Internal funds management and transfers
 
 ## Current Setup
 - **Language**: Python 3.11
@@ -37,6 +38,12 @@ This project simulates a complete fake financial clearing network including card
 - ✅ **WORKFLOW ACTIVE**: Merchant Admin Dashboard running successfully on port 5000
 - ✅ **DEPLOYMENT CONFIGURED**: Set up autoscale deployment with proper run command
 - ✅ **DATA VERIFICATION**: All JSON data files present and accessible (786 cards, settlements, etc.)
+- ✅ **FUNDS MOVEMENT FEATURE**: Implemented complete funds transfer system
+  - **Funds Movement API** (Port 8000): Transfer funds between accounts, add funds, track history
+  - **Dashboard Integration**: Added UI for funds transfers with real-time feedback
+  - **Transfer Tracking**: Automatic logging of all fund movements in `fund_transfers.json`
+  - **Balance Management**: Proper handling of unlimited vs limited balance accounts
+  - **Security Features**: PAN masking, transaction validation, status checking
 - ✅ **LIVE CARD OPERATIONS ENABLED**: Complete backend validation and fixes applied
 - ✅ **Authorization System**: Implemented real card validation and balance enforcement
 - ✅ **ACH Settlement**: Fixed file generation reliability and SWIFT message creation
