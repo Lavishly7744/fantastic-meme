@@ -1,0 +1,23 @@
+[
+  {
+    "wire_transfer_id": "WIRE_20250920_001",
+    "origin_bank": "Chase Bank",
+    "amount": 15000.00,
+    "reference_number": "REF123456789",
+    "settlement_date": "2025-09-20"
+  },
+  {
+    "wire_transfer_id": "WIRE_20250920_002",
+    "origin_bank": "Bank of America", 
+    "amount": 8750.50,
+    "reference_number": "REF987654321",
+    "settlement_date": "2025-09-20"
+  },
+  {
+    "wire_transfer_id": "WIRE_20250919_001",
+    "origin_bank": "Wells Fargo",
+    "amount": 22500.00,
+    "reference_number": "REF456789123",
+    "settlement_date": "2025-09-19"
+  }
+]

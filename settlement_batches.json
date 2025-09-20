@@ -1,0 +1,17 @@
+[
+  {
+    "batch_id": "BATCH_2025092001",
+    "total_amount": 12500.00,
+    "timestamp": "2025-09-20 08:30:00"
+  },
+  {
+    "batch_id": "BATCH_2025092002",
+    "total_amount": 7850.25,
+    "timestamp": "2025-09-20 14:15:00"
+  },
+  {
+    "batch_id": "BATCH_2025091901",
+    "total_amount": 24300.75,
+    "timestamp": "2025-09-19 16:45:00"
+  }
+]

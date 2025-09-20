@@ -1,0 +1,20 @@
+[
+  {
+    "settlement_id": "ACH_20250920_001",
+    "batch_id": "BATCH_2025092001",
+    "amount": 12500.00,
+    "pushback_timestamp": "2025-09-20 10:30:00"
+  },
+  {
+    "settlement_id": "ACH_20250920_002", 
+    "batch_id": "BATCH_2025092002",
+    "amount": 7850.25,
+    "pushback_timestamp": "2025-09-20 16:15:00"
+  },
+  {
+    "settlement_id": "ACH_20250919_001",
+    "batch_id": "BATCH_2025091901", 
+    "amount": 24300.75,
+    "pushback_timestamp": "2025-09-19 18:45:00"
+  }
+]
